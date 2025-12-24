@@ -7,7 +7,7 @@
 
 ## Phase 2: Core Selection Engine (Content Script)
 - [x] Task: Create content script with basic state machine logic. [a8abb18]
-- [ ] Task: Implement visual highlights and floating label UI.
+- [x] Task: Implement visual highlights and floating label UI. [3e22b63]
 - [ ] Task: Implement click interception and text capture logic.
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Core Selection Engine (Content Script)' (Protocol in workflow.md)
 
