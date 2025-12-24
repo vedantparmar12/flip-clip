@@ -4,5 +4,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-## [~] Track: Implement Local-First Storage and Metadata Management
-*Link: [./conductor/tracks/local_storage_metadata_20251225/](./conductor/tracks/local_storage_metadata_20251225/)*
+## [~] Track: Implement Dataset Dashboard and JSONL Export
+*Link: [./conductor/tracks/dataset_dashboard_export_20251225/](./conductor/tracks/dataset_dashboard_export_20251225/)*
