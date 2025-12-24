@@ -6,7 +6,7 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Scaffolding' (Protocol in workflow.md) [3adfe4b]
 
 ## Phase 2: Core Selection Engine (Content Script)
-- [ ] Task: Create content script with basic state machine logic.
+- [x] Task: Create content script with basic state machine logic. [a8abb18]
 - [ ] Task: Implement visual highlights and floating label UI.
 - [ ] Task: Implement click interception and text capture logic.
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Core Selection Engine (Content Script)' (Protocol in workflow.md)
