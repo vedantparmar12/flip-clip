@@ -12,7 +12,7 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 2: Review & Save UI' (Protocol in workflow.md) [24620f8]
 
 ## Phase 3: Integration & Persistence
-- [~] Task: Connect SelectionMachine completion to open `SaveModal`.
+- [x] Task: Connect SelectionMachine completion to open `SaveModal`. [e29bb99]
 - [ ] Task: Implement "Save" action to persist data via Dexie service.
 - [ ] Task: Implement "Cancel" action to reset state.
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Integration & Persistence' (Protocol in workflow.md)
