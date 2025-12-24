@@ -6,12 +6,12 @@
 - [x] Task: Implement "Delete" functionality in the table. [81d766c]
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Dashboard UI & Data Listing' (Protocol in workflow.md) [a62472c]
 
-## Phase 2: Export Logic
+## Phase 2: Export Logic [checkpoint: cbe23d5]
 - [x] Task: Implement `exportService` to convert data to JSONL formats (OpenAI, Anthropic). [c920085]
 - [x] Task: Create unit tests for JSONL formatting logic. [c920085]
-- [ ] Task: Conductor - User Manual Verification 'Phase 2: Export Logic' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 2: Export Logic' (Protocol in workflow.md) [cbe23d5]
 
 ## Phase 3: Integration & Polish
-- [ ] Task: Add "Export" button with format selection dropdown to Dashboard.
+- [~] Task: Add "Export" button with format selection dropdown to Dashboard.
 - [ ] Task: Add "Open Dashboard" button to the main Popup UI.
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Integration & Polish' (Protocol in workflow.md)
