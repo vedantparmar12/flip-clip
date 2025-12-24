@@ -1,0 +1,18 @@
+# Track Plan: Local-First Storage & Metadata Management
+
+## Phase 1: Database Initialization
+- [x] Task: Install Dexie.js and define the database schema. [0b8d436]
+- [ ] Task: Create a database service/utility for CRUD operations.
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Database Initialization' (Protocol in workflow.md)
+
+## Phase 2: Review & Save UI
+- [ ] Task: Create the `SaveModal` component with Shadcn UI (Dialog/Form).
+- [ ] Task: Implement form state for System Prompt and Tags.
+- [ ] Task: Integrate `SaveModal` into the content script (Shadow DOM).
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Review & Save UI' (Protocol in workflow.md)
+
+## Phase 3: Integration & Persistence
+- [ ] Task: Connect SelectionMachine completion to open `SaveModal`.
+- [ ] Task: Implement "Save" action to persist data via Dexie service.
+- [ ] Task: Implement "Cancel" action to reset state.
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Integration & Persistence' (Protocol in workflow.md)
