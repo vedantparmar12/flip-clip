@@ -8,7 +8,7 @@
 ## Phase 2: Review & Save UI
 - [x] Task: Create the `SaveModal` component with Shadcn UI (Dialog/Form). [5224144]
 - [x] Task: Implement form state for System Prompt and Tags. [d3a1e9a]
-- [ ] Task: Integrate `SaveModal` into the content script (Shadow DOM).
+- [x] Task: Integrate `SaveModal` into the content script (Shadow DOM). [e29bb99]
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Review & Save UI' (Protocol in workflow.md)
 
 ## Phase 3: Integration & Persistence
