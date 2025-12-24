@@ -12,6 +12,6 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 2: Export Logic' (Protocol in workflow.md) [cbe23d5]
 
 ## Phase 3: Integration & Polish
-- [~] Task: Add "Export" button with format selection dropdown to Dashboard.
+- [x] Task: Add "Export" button with format selection dropdown to Dashboard. [107f101]
 - [ ] Task: Add "Open Dashboard" button to the main Popup UI.
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Integration & Polish' (Protocol in workflow.md)
