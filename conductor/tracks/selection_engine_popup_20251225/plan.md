@@ -1,9 +1,9 @@
 # Track Plan: Selection Engine & Popup UI
 
-## Phase 1: Project Initialization & Scaffolding
+## Phase 1: Project Initialization & Scaffolding [checkpoint: 3adfe4b]
 - [x] Task: Initialize Plasmo project with TypeScript and Tailwind CSS. [881d105]
 - [x] Task: Configure Shadcn UI components. [2bf918a]
-- [ ] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Scaffolding' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Scaffolding' (Protocol in workflow.md) [3adfe4b]
 
 ## Phase 2: Core Selection Engine (Content Script)
 - [ ] Task: Create content script with basic state machine logic.
