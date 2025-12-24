@@ -4,5 +4,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-## [~] Track: Build the core "Dual-Click" selection engine and the extension's basic popup UI.
-*Link: [./conductor/tracks/selection_engine_popup_20251225/](./conductor/tracks/selection_engine_popup_20251225/)*
+## [~] Track: Implement Local-First Storage and Metadata Management
+*Link: [./conductor/tracks/local_storage_metadata_20251225/](./conductor/tracks/local_storage_metadata_20251225/)*
