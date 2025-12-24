@@ -2,6 +2,7 @@ import cssText from "data-text:~style.css"
 import type { PlasmoCSConfig } from "plasmo"
 import { useEffect, useState } from "react"
 
+import { dbService } from "@/lib/db-service"
 import { SelectionMachine, type SelectionData, type SelectionMode } from "@/lib/selection-machine"
 import { SaveModal } from "~features/save-modal"
 import { SelectionOverlay } from "~features/selection-overlay"
@@ -88,16 +89,28 @@ const PlasmoOverlay = () => {
     return () => chrome.runtime.onMessage.removeListener(handleMessage)
   }, [machine])
 
+  const handleSave = async (meta: { systemPrompt: string; tags: string[] }) => {
+    try {
+      await dbService.savePair({
+        input: capturedData.input,
+        output: capturedData.output,
+        ...meta
+      })
+      alert("Pair saved to local dataset!")
+      setIsModalOpen(false)
+    } catch (err) {
+      console.error("Failed to save pair:", err)
+      alert("Error saving pair. Check console.")
+    }
+  }
+
   return (
     <>
       <SelectionOverlay mode={mode} />
       <SaveModal
         isOpen={isModalOpen}
         onClose={() => setIsModalOpen(false)}
-        onSave={(meta) => {
-          console.log("Saving with metadata:", { ...capturedData, ...meta })
-          // Implementation in next phase
-        }}
+        onSave={handleSave}
         input={capturedData.input}
         output={capturedData.output}
       />
