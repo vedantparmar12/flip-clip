@@ -11,8 +11,8 @@
 - [x] Task: Integrate `SaveModal` into the content script (Shadow DOM). [e29bb99]
 - [x] Task: Conductor - User Manual Verification 'Phase 2: Review & Save UI' (Protocol in workflow.md) [24620f8]
 
-## Phase 3: Integration & Persistence
+## Phase 3: Integration & Persistence [checkpoint: 910a899]
 - [x] Task: Connect SelectionMachine completion to open `SaveModal`. [e29bb99]
 - [x] Task: Implement "Save" action to persist data via Dexie service. [7a705ab]
 - [x] Task: Implement "Cancel" action to reset state. [e29bb99]
-- [ ] Task: Conductor - User Manual Verification 'Phase 3: Integration & Persistence' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 3: Integration & Persistence' (Protocol in workflow.md) [910a899]
