@@ -3,7 +3,7 @@
 ## Phase 1: Dashboard UI & Data Listing
 - [x] Task: Create `src/dashboard.tsx` as a new Plasmo page. [51f22d7]
 - [x] Task: Create a `DashboardTable` component to list captured pairs. [81d766c]
-- [~] Task: Implement "Delete" functionality in the table.
+- [x] Task: Implement "Delete" functionality in the table. [81d766c]
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Dashboard UI & Data Listing' (Protocol in workflow.md)
 
 ## Phase 2: Export Logic
