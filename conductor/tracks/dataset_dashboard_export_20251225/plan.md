@@ -7,8 +7,8 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Dashboard UI & Data Listing' (Protocol in workflow.md) [a62472c]
 
 ## Phase 2: Export Logic
-- [~] Task: Implement `exportService` to convert data to JSONL formats (OpenAI, Anthropic).
-- [ ] Task: Create unit tests for JSONL formatting logic.
+- [x] Task: Implement `exportService` to convert data to JSONL formats (OpenAI, Anthropic). [c920085]
+- [x] Task: Create unit tests for JSONL formatting logic. [c920085]
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Export Logic' (Protocol in workflow.md)
 
 ## Phase 3: Integration & Polish
