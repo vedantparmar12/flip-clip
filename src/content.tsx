@@ -44,13 +44,32 @@ const PlasmoOverlay = () => {
       target.classList.remove("fs-clipper-input-hover", "fs-clipper-output-hover")
     }
 
-    // Capture phase for highlights might be overkill but good for consistency
+    const handleClick = (e: MouseEvent) => {
+      if (mode === "IDLE") return
+
+      e.preventDefault()
+      e.stopPropagation()
+
+      const target = e.target as HTMLElement
+      const text = target.innerText.trim()
+
+      if (!text) return
+
+      const finished = machine.capture(text)
+      if (finished) {
+        const data = machine.getData()
+        alert(`Captured Pair!\n\nINPUT: ${data.input.substring(0, 50)}...\n\nOUTPUT: ${data.output.substring(0, 50)}...`)
+      }
+    }
+
     document.addEventListener("mouseover", handleMouseOver, true)
     document.addEventListener("mouseout", handleMouseOut, true)
+    document.addEventListener("click", handleClick, true)
 
     return () => {
       document.removeEventListener("mouseover", handleMouseOver, true)
       document.removeEventListener("mouseout", handleMouseOut, true)
+      document.removeEventListener("click", handleClick, true)
     }
   }, [mode])
 
