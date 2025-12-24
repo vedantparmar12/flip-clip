@@ -5,11 +5,11 @@
 - [x] Task: Configure Shadcn UI components. [2bf918a]
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Scaffolding' (Protocol in workflow.md) [3adfe4b]
 
-## Phase 2: Core Selection Engine (Content Script)
+## Phase 2: Core Selection Engine (Content Script) [checkpoint: 8a7c9c0]
 - [x] Task: Create content script with basic state machine logic. [a8abb18]
 - [x] Task: Implement visual highlights and floating label UI. [3e22b63]
 - [x] Task: Implement click interception and text capture logic. [85da648]
-- [ ] Task: Conductor - User Manual Verification 'Phase 2: Core Selection Engine (Content Script)' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 2: Core Selection Engine (Content Script)' (Protocol in workflow.md) [8a7c9c0]
 
 ## Phase 3: Popup UI & Integration
 - [ ] Task: Design and implement the basic Popup UI with Start button.
