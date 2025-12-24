@@ -11,7 +11,7 @@
 - [x] Task: Create unit tests for JSONL formatting logic. [c920085]
 - [x] Task: Conductor - User Manual Verification 'Phase 2: Export Logic' (Protocol in workflow.md) [cbe23d5]
 
-## Phase 3: Integration & Polish
+## Phase 3: Integration & Polish [checkpoint: 720c767]
 - [x] Task: Add "Export" button with format selection dropdown to Dashboard. [107f101]
 - [x] Task: Add "Open Dashboard" button to the main Popup UI. [1383354]
-- [ ] Task: Conductor - User Manual Verification 'Phase 3: Integration & Polish' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 3: Integration & Polish' (Protocol in workflow.md) [720c767]
