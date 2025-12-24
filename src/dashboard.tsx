@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { DashboardTable } from "~features/dashboard-table"
 import "~style.css"
 
 function Dashboard() {
@@ -11,9 +11,7 @@ function Dashboard() {
         </header>
         
         <main>
-          <div className="plasmo-rounded-lg plasmo-border plasmo-bg-card plasmo-text-card-foreground plasmo-shadow-sm plasmo-p-6">
-            <p>Loading data...</p>
-          </div>
+          <DashboardTable />
         </main>
       </div>
     </div>
