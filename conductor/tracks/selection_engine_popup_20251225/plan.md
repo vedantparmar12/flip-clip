@@ -14,5 +14,5 @@
 ## Phase 3: Popup UI & Integration
 - [x] Task: Design and implement the basic Popup UI with Start button. [2f6db1e]
 - [x] Task: Implement message passing between Popup and Content Script. [549d447]
-- [ ] Task: Verify end-to-end capture flow (Select Input -> Select Output -> Alert data).
+- [x] Task: Verify end-to-end capture flow (Select Input -> Select Output -> Alert data). [ae8125b]
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Popup UI & Integration' (Protocol in workflow.md)
