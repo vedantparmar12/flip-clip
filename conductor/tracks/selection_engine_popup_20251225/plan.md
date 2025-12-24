@@ -12,7 +12,7 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 2: Core Selection Engine (Content Script)' (Protocol in workflow.md) [8a7c9c0]
 
 ## Phase 3: Popup UI & Integration
-- [ ] Task: Design and implement the basic Popup UI with Start button.
+- [x] Task: Design and implement the basic Popup UI with Start button. [2f6db1e]
 - [ ] Task: Implement message passing between Popup and Content Script.
 - [ ] Task: Verify end-to-end capture flow (Select Input -> Select Output -> Alert data).
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Popup UI & Integration' (Protocol in workflow.md)
