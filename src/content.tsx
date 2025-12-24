@@ -1,48 +1,65 @@
 import cssText from "data-text:~style.css"
 import type { PlasmoCSConfig } from "plasmo"
+import { useEffect, useState } from "react"
 
-import { CountButton } from "~features/count-button"
+import { SelectionMachine, type SelectionMode } from "@/lib/selection-machine"
+import { SelectionOverlay } from "~features/selection-overlay"
 
 export const config: PlasmoCSConfig = {
   matches: ["<all_urls>"]
 }
 
-/**
- * Generates a style element with adjusted CSS to work correctly within a Shadow DOM.
- *
- * Tailwind CSS relies on `rem` units, which are based on the root font size (typically defined on the <html>
- * or <body> element). However, in a Shadow DOM (as used by Plasmo), there is no native root element, so the
- * rem values would reference the actual page's root font size—often leading to sizing inconsistencies.
- *
- * To address this, we:
- * 1. Replace the `:root` selector with `:host(plasmo-csui)` to properly scope the styles within the Shadow DOM.
- * 2. Convert all `rem` units to pixel values using a fixed base font size, ensuring consistent styling
- *    regardless of the host page's font size.
- */
 export const getStyle = (): HTMLStyleElement => {
   const baseFontSize = 16
-
   let updatedCssText = cssText.replaceAll(":root", ":host(plasmo-csui)")
   const remRegex = /([\d.]+)rem/g
   updatedCssText = updatedCssText.replace(remRegex, (match, remValue) => {
     const pixelsValue = parseFloat(remValue) * baseFontSize
-
     return `${pixelsValue}px`
   })
-
   const styleElement = document.createElement("style")
-
   styleElement.textContent = updatedCssText
-
   return styleElement
 }
 
 const PlasmoOverlay = () => {
-  return (
-    <div className="plasmo-z-50 plasmo-flex plasmo-fixed plasmo-top-32 plasmo-right-8">
-      <CountButton />
-    </div>
-  )
+  const [mode, setMode] = useState<SelectionMode>("IDLE")
+  const [machine] = useState(() => new SelectionMachine(setMode))
+
+  useEffect(() => {
+    const handleMouseOver = (e: MouseEvent) => {
+      if (mode === "IDLE") return
+      const target = e.target as HTMLElement
+      if (target.tagName === "BODY" || target.tagName === "HTML") return
+
+      if (mode === "SELECT_INPUT") {
+        target.classList.add("fs-clipper-input-hover")
+      } else if (mode === "SELECT_OUTPUT") {
+        target.classList.add("fs-clipper-output-hover")
+      }
+    }
+
+    const handleMouseOut = (e: MouseEvent) => {
+      const target = e.target as HTMLElement
+      target.classList.remove("fs-clipper-input-hover", "fs-clipper-output-hover")
+    }
+
+    // Capture phase for highlights might be overkill but good for consistency
+    document.addEventListener("mouseover", handleMouseOver, true)
+    document.addEventListener("mouseout", handleMouseOut, true)
+
+    return () => {
+      document.removeEventListener("mouseover", handleMouseOver, true)
+      document.removeEventListener("mouseout", handleMouseOut, true)
+    }
+  }, [mode])
+
+  // TEMPORARY: Start machine on load for testing
+  useEffect(() => {
+    // sm.start() // Will be triggered by message later
+  }, [])
+
+  return <SelectionOverlay mode={mode} />
 }
 
 export default PlasmoOverlay
