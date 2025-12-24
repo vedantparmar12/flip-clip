@@ -1,0 +1,18 @@
+# Track Plan: Selection Engine & Popup UI
+
+## Phase 1: Project Initialization & Scaffolding
+- [ ] Task: Initialize Plasmo project with TypeScript and Tailwind CSS.
+- [ ] Task: Configure Shadcn UI components.
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Scaffolding' (Protocol in workflow.md)
+
+## Phase 2: Core Selection Engine (Content Script)
+- [ ] Task: Create content script with basic state machine logic.
+- [ ] Task: Implement visual highlights and floating label UI.
+- [ ] Task: Implement click interception and text capture logic.
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Core Selection Engine (Content Script)' (Protocol in workflow.md)
+
+## Phase 3: Popup UI & Integration
+- [ ] Task: Design and implement the basic Popup UI with Start button.
+- [ ] Task: Implement message passing between Popup and Content Script.
+- [ ] Task: Verify end-to-end capture flow (Select Input -> Select Output -> Alert data).
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Popup UI & Integration' (Protocol in workflow.md)
