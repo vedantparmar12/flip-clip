@@ -1,0 +1,17 @@
+# Track Plan: Dataset Dashboard & JSONL Export
+
+## Phase 1: Dashboard UI & Data Listing
+- [x] Task: Create `src/dashboard.tsx` as a new Plasmo page. [51f22d7]
+- [~] Task: Create a `DashboardTable` component to list captured pairs.
+- [ ] Task: Implement "Delete" functionality in the table.
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Dashboard UI & Data Listing' (Protocol in workflow.md)
+
+## Phase 2: Export Logic
+- [ ] Task: Implement `exportService` to convert data to JSONL formats (OpenAI, Anthropic).
+- [ ] Task: Create unit tests for JSONL formatting logic.
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Export Logic' (Protocol in workflow.md)
+
+## Phase 3: Integration & Polish
+- [ ] Task: Add "Export" button with format selection dropdown to Dashboard.
+- [ ] Task: Add "Open Dashboard" button to the main Popup UI.
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Integration & Polish' (Protocol in workflow.md)
