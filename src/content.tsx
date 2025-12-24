@@ -2,7 +2,8 @@ import cssText from "data-text:~style.css"
 import type { PlasmoCSConfig } from "plasmo"
 import { useEffect, useState } from "react"
 
-import { SelectionMachine, type SelectionMode } from "@/lib/selection-machine"
+import { SelectionMachine, type SelectionData, type SelectionMode } from "@/lib/selection-machine"
+import { SaveModal } from "~features/save-modal"
 import { SelectionOverlay } from "~features/selection-overlay"
 
 export const config: PlasmoCSConfig = {
@@ -25,6 +26,9 @@ export const getStyle = (): HTMLStyleElement => {
 const PlasmoOverlay = () => {
   const [mode, setMode] = useState<SelectionMode>("IDLE")
   const [machine] = useState(() => new SelectionMachine(setMode))
+  
+  const [isModalOpen, setIsModalOpen] = useState(false)
+  const [capturedData, setCapturedData] = useState<SelectionData>({ input: "", output: "" })
 
   useEffect(() => {
     const handleMouseOver = (e: MouseEvent) => {
@@ -57,8 +61,8 @@ const PlasmoOverlay = () => {
 
       const finished = machine.capture(text)
       if (finished) {
-        const data = machine.getData()
-        alert(`Captured Pair!\n\nINPUT: ${data.input.substring(0, 50)}...\n\nOUTPUT: ${data.output.substring(0, 50)}...`)
+        setCapturedData(machine.getData())
+        setIsModalOpen(true)
       }
     }
 
@@ -71,7 +75,7 @@ const PlasmoOverlay = () => {
       document.removeEventListener("mouseout", handleMouseOut, true)
       document.removeEventListener("click", handleClick, true)
     }
-  }, [mode])
+  }, [mode, machine])
 
   useEffect(() => {
     const handleMessage = (message: any) => {
@@ -84,7 +88,21 @@ const PlasmoOverlay = () => {
     return () => chrome.runtime.onMessage.removeListener(handleMessage)
   }, [machine])
 
-  return <SelectionOverlay mode={mode} />
+  return (
+    <>
+      <SelectionOverlay mode={mode} />
+      <SaveModal
+        isOpen={isModalOpen}
+        onClose={() => setIsModalOpen(false)}
+        onSave={(meta) => {
+          console.log("Saving with metadata:", { ...capturedData, ...meta })
+          // Implementation in next phase
+        }}
+        input={capturedData.input}
+        output={capturedData.output}
+      />
+    </>
+  )
 }
 
 export default PlasmoOverlay
