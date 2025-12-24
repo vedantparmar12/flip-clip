@@ -5,14 +5,14 @@
 - [x] Task: Create a database service/utility for CRUD operations. [791e6b8]
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Database Initialization' (Protocol in workflow.md) [77981b6]
 
-## Phase 2: Review & Save UI
+## Phase 2: Review & Save UI [checkpoint: 24620f8]
 - [x] Task: Create the `SaveModal` component with Shadcn UI (Dialog/Form). [5224144]
 - [x] Task: Implement form state for System Prompt and Tags. [d3a1e9a]
 - [x] Task: Integrate `SaveModal` into the content script (Shadow DOM). [e29bb99]
-- [ ] Task: Conductor - User Manual Verification 'Phase 2: Review & Save UI' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 2: Review & Save UI' (Protocol in workflow.md) [24620f8]
 
 ## Phase 3: Integration & Persistence
-- [ ] Task: Connect SelectionMachine completion to open `SaveModal`.
+- [~] Task: Connect SelectionMachine completion to open `SaveModal`.
 - [ ] Task: Implement "Save" action to persist data via Dexie service.
 - [ ] Task: Implement "Cancel" action to reset state.
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Integration & Persistence' (Protocol in workflow.md)
