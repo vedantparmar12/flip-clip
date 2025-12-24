@@ -73,10 +73,16 @@ const PlasmoOverlay = () => {
     }
   }, [mode])
 
-  // TEMPORARY: Start machine on load for testing
   useEffect(() => {
-    // sm.start() // Will be triggered by message later
-  }, [])
+    const handleMessage = (message: any) => {
+      if (message.type === "START_SELECTION") {
+        machine.start()
+      }
+    }
+
+    chrome.runtime.onMessage.addListener(handleMessage)
+    return () => chrome.runtime.onMessage.removeListener(handleMessage)
+  }, [machine])
 
   return <SelectionOverlay mode={mode} />
 }

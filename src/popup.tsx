@@ -4,9 +4,16 @@ import { Target } from "lucide-react"
 import "~style.css"
 
 function IndexPopup() {
-  const handleStart = () => {
-    console.log("Start selection")
-    // Message passing will be implemented in the next task
+  const handleStart = async () => {
+    const [tab] = await chrome.tabs.query({
+      active: true,
+      currentWindow: true
+    })
+
+    if (tab?.id) {
+      chrome.tabs.sendMessage(tab.id, { type: "START_SELECTION" })
+      window.close() // Close popup to let user select
+    }
   }
 
   return (
