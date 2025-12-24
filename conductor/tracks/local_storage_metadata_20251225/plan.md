@@ -2,7 +2,7 @@
 
 ## Phase 1: Database Initialization
 - [x] Task: Install Dexie.js and define the database schema. [0b8d436]
-- [ ] Task: Create a database service/utility for CRUD operations.
+- [x] Task: Create a database service/utility for CRUD operations. [791e6b8]
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Database Initialization' (Protocol in workflow.md)
 
 ## Phase 2: Review & Save UI
