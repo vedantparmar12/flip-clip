@@ -37,7 +37,10 @@ describe("DashboardTable", () => {
       expect(screen.getByText("i1")).toBeDefined()
     })
 
-    const deleteBtn = screen.getByRole("button") // Ghost button with icon
+    const buttons = screen.getAllByRole("button")
+    const deleteBtn = buttons.find(b => b.querySelector(".lucide-trash2"))
+    if (!deleteBtn) throw new Error("Delete button not found")
+    
     fireEvent.click(deleteBtn)
 
     await waitFor(() => {
