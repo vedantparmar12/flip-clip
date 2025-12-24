@@ -13,6 +13,6 @@
 
 ## Phase 3: Integration & Persistence
 - [x] Task: Connect SelectionMachine completion to open `SaveModal`. [e29bb99]
-- [ ] Task: Implement "Save" action to persist data via Dexie service.
+- [x] Task: Implement "Save" action to persist data via Dexie service. [7a705ab]
 - [ ] Task: Implement "Cancel" action to reset state.
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Integration & Persistence' (Protocol in workflow.md)
